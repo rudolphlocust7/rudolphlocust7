@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Maropeng Rudy Lepuru 👋
 
-<!--
-**rudolphlocust7/rudolphlocust7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Tshwane University of Technology.
+Looking for a Work-Integrated Learning (WIL) or vacation-work placement in software development.
 
-Here are some ideas to get you started:
+## What I work with
+Java · HTML · CSS · SQL · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Java ATM System](https://github.com/rudolphlocust7/java-atm-system): console banking app with PIN login, transfers and sorted history
+
+## Contact
+rudymaropeng7@gmail.com · [LinkedIn](https://linkedin.com/in/maropeng-lepuru)
