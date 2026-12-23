@@ -2,7 +2,7 @@
 
 **Computer Science student | Aspiring Software Developer**
 
-I'm a first-year Diploma in Computer Science student at Tshwane University of Technology. I enjoy solving problems with code, and I'm building my skills in Java, web development and databases.
+I'm a first-year Diploma in Computer Science student at Tshwane University of Technology.I'm building my skills in Java, web development and databases.
 
 **I'm looking for a Work-Integrated Learning (WIL) or vacation-work placement in software development.**
 
