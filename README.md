@@ -21,8 +21,6 @@ I'm a first-year Diploma in Computer Science student at Tshwane University of Te
 | --- | --- | --- |
 | [Java ATM System](https://github.com/rudolphlocust7/java-atm-system) | Console banking app with PIN login (3 attempts), deposits, withdrawals with service fee, transfers, input validation and a sorted transaction history | Java |
 
-More projects coming soon: a personal portfolio website.
-
 ## What I'm learning right now
 
 - Object-oriented programming in Java
