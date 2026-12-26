@@ -24,7 +24,6 @@ I'm a first-year Diploma in Computer Science student at Tshwane University of Te
 ## What I'm learning right now
 
 - Object-oriented programming in Java
-- Building responsive websites with HTML, CSS and JavaScript
 - Writing SQL queries and working with databases
 - Git and GitHub workflows
 
